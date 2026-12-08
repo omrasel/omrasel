@@ -1,16 +1,18 @@
-## Hi there 👋
+# Omar Faruque
 
-<!--
-**omrasel/omrasel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Executive Mechanical Engineer working in FMCG manufacturing, with 10+ years of experience in planned maintenance, TPM, equipment reliability, and process improvement.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Planned and preventive maintenance
+- TPM and equipment reliability
+- OEE, MTTR, and MTBF analysis
+- Root cause analysis and continuous improvement
+- Utilities, RO, ETP, STP, and industrial water reuse
+- SAP MM and PP
+- CAPEX and engineering projects
+- Safety, GMP, and ISO systems
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/omar-faruque
